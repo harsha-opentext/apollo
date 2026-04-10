@@ -12,7 +12,15 @@ import SwiftData
 struct apolloApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            CalorieEntry.self,
+            WeightEntry.self,
+            Recipe.self,
+            RecipeIngredient.self,
+            Ingredient.self,
+            RecipeItem.self,
+            PlayableRecipe.self,
+            PlayableStep.self,
+            PlayableRecipeIngredient.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
@@ -25,8 +33,24 @@ struct apolloApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
+                .onAppear {
+                    refreshWidgetData()
+                }
+                .onReceive(NotificationCenter.default.publisher(for: UIApplication.willResignActiveNotification)) { _ in
+                    refreshWidgetData()
+                }
         }
         .modelContainer(sharedModelContainer)
+    }
+
+    @MainActor
+    private func refreshWidgetData() {
+        let context = sharedModelContainer.mainContext
+        let budget = UserDefaults.standard.integer(forKey: "dailyCalorieBudget")
+        let effectiveBudget = budget > 0 ? budget : 2000
+        if let entries = try? context.fetch(FetchDescriptor<CalorieEntry>()) {
+            WidgetDataStore.refresh(entries: entries, budget: effectiveBudget)
+        }
     }
 }

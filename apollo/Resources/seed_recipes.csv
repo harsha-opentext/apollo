@@ -1,0 +1,184 @@
+# Apollo Seed Data — starter ingredients and recipes
+# Format: single CSV, rows identified by "type" column.
+#
+# INGREDIENT rows:
+#   type, name, calories_per_100g, protein_per_100g, carbs_per_100g, fat_per_100g, default_unit
+#
+# RECIPE_ITEM rows:
+#   type, recipe_name, recipe_description, ingredient_name, amount, is_anchor, range_min_pct, range_max_pct
+#   (recipe_description is only read from the FIRST recipe_item row for a given recipe)
+#
+type,name,calories_per_100g,protein_per_100g,carbs_per_100g,fat_per_100g,default_unit
+ingredient,Moong Dal (cooked),105,7.0,18.3,0.4,g
+ingredient,Rajma / Kidney Beans (cooked),127,8.7,22.8,0.5,g
+ingredient,Horse Gram (cooked),110,8.6,19.0,0.5,g
+ingredient,Soya Chunks (dry),345,52.0,33.0,0.5,g
+ingredient,Paneer,265,18.3,1.2,20.8,g
+ingredient,Milk (full fat),61,3.2,4.8,3.3,ml
+ingredient,Whey Protein Powder,380,80.0,10.0,4.0,g
+ingredient,Ghee,900,0.0,0.0,100.0,g
+ingredient,Cream,345,2.1,2.8,36.0,g
+ingredient,Curd / Yogurt (plain),61,3.1,4.7,3.4,g
+ingredient,Basmati Rice (cooked),130,2.7,28.2,0.3,g
+ingredient,Aashirvaad Chapati,260,7.8,52.0,4.2,g
+ingredient,White Bread Slice,265,9.0,49.0,3.2,g
+ingredient,Penne Pasta (dry),371,13.0,72.2,1.5,g
+ingredient,Spinach,23,2.9,3.6,0.4,g
+ingredient,Onion,40,1.1,9.3,0.1,g
+ingredient,Tomato,18,0.9,3.9,0.2,g
+ingredient,Capsicum,31,1.0,6.0,0.3,g
+ingredient,Egg (whole),155,13.0,1.1,11.0,g
+ingredient,Apple,52,0.3,13.8,0.2,g
+ingredient,Canned Tomatoes,24,1.1,4.5,0.2,g
+ingredient,Arrabbiata Sauce (jar),55,1.7,8.0,1.8,g
+ingredient,Olive Oil,884,0.0,0.0,100.0,g
+ingredient,Coconut Oil,892,0.0,0.0,100.0,g
+ingredient,Jam / Fruit Preserve,250,0.3,62.0,0.1,g
+ingredient,Tamarind Paste,239,2.7,57.4,0.6,g
+ingredient,Garlic,149,6.4,33.1,0.5,g
+ingredient,Ginger,80,1.8,17.8,0.7,g
+ingredient,Cumin Seeds,375,17.8,44.2,22.3,g
+ingredient,Garam Masala,351,12.7,50.4,14.6,g
+ingredient,Turmeric,354,7.8,64.9,9.9,g
+ingredient,Red Chilli Flakes,314,12.0,56.6,17.3,g
+ingredient,Coriander Powder,298,12.4,54.9,17.8,g
+ingredient,Mustard Seeds,508,26.1,28.1,36.2,g
+ingredient,Curry Leaves,108,6.1,18.7,0.9,g
+ingredient,Salt,0,0.0,0.0,0.0,g
+ingredient,Parmesan (grated),431,38.5,3.2,28.6,g
+ingredient,Fresh Basil,23,3.1,2.7,0.6,g
+#
+type,recipe_name,recipe_description,ingredient_name,amount,is_anchor,range_min_pct,range_max_pct
+recipe_item,Dal Tadka,Classic tempered yellow moong dal,Moong Dal (cooked),200,true,60,160
+recipe_item,Dal Tadka,,Basmati Rice (cooked),150,false,50,200
+recipe_item,Dal Tadka,,Ghee,8,false,30,120
+recipe_item,Dal Tadka,,Onion,60,false,50,150
+recipe_item,Dal Tadka,,Tomato,80,false,50,150
+recipe_item,Dal Tadka,,Garlic,6,false,50,150
+recipe_item,Dal Tadka,,Ginger,4,false,50,150
+recipe_item,Dal Tadka,,Cumin Seeds,2,false,50,150
+recipe_item,Dal Tadka,,Turmeric,1,false,50,150
+recipe_item,Dal Tadka,,Salt,2,false,50,150
+recipe_item,Rajma,Punjabi red kidney bean curry with rice,Rajma / Kidney Beans (cooked),200,true,60,160
+recipe_item,Rajma,,Basmati Rice (cooked),150,false,50,200
+recipe_item,Rajma,,Onion,80,false,50,150
+recipe_item,Rajma,,Tomato,100,false,60,150
+recipe_item,Rajma,,Ghee,8,false,30,120
+recipe_item,Rajma,,Garlic,8,false,50,150
+recipe_item,Rajma,,Ginger,5,false,50,150
+recipe_item,Rajma,,Garam Masala,2,false,50,150
+recipe_item,Rajma,,Coriander Powder,2,false,50,150
+recipe_item,Rajma,,Salt,2,false,50,150
+recipe_item,Apple Milk Protein Shake,Post-workout protein shake with milk apple and whey,Milk (full fat),250,true,50,150
+recipe_item,Apple Milk Protein Shake,,Whey Protein Powder,30,false,50,150
+recipe_item,Apple Milk Protein Shake,,Apple,150,false,50,150
+recipe_item,Egg Curry,Boiled eggs in spiced onion-tomato gravy,Egg (whole),200,true,50,200
+recipe_item,Egg Curry,,Onion,80,false,50,150
+recipe_item,Egg Curry,,Tomato,100,false,60,150
+recipe_item,Egg Curry,,Coconut Oil,8,false,30,120
+recipe_item,Egg Curry,,Garlic,6,false,50,150
+recipe_item,Egg Curry,,Ginger,4,false,50,150
+recipe_item,Egg Curry,,Garam Masala,2,false,50,150
+recipe_item,Egg Curry,,Turmeric,1,false,50,150
+recipe_item,Egg Curry,,Salt,2,false,50,150
+recipe_item,Aashirvaad Chapati,Plain Aashirvaad whole wheat chapati,Aashirvaad Chapati,80,true,50,250
+recipe_item,Bread and Jam,White bread slices with fruit jam,White Bread Slice,60,true,50,200
+recipe_item,Bread and Jam,,Jam / Fruit Preserve,20,false,30,200
+recipe_item,Arrabbiata Pasta,Penne pasta with spicy tomato arrabbiata sauce,Penne Pasta (dry),80,true,60,200
+recipe_item,Arrabbiata Pasta,,Arrabbiata Sauce (jar),150,false,60,150
+recipe_item,Arrabbiata Pasta,,Olive Oil,10,false,40,120
+recipe_item,Arrabbiata Pasta,,Garlic,8,false,50,150
+recipe_item,Arrabbiata Pasta,,Red Chilli Flakes,1,false,30,200
+recipe_item,Arrabbiata Pasta,,Parmesan (grated),15,false,0,200
+recipe_item,Arrabbiata Pasta,,Fresh Basil,5,false,0,300
+recipe_item,Arrabbiata Pasta,,Salt,2,false,50,150
+recipe_item,Paneer Stir Fry with Chapati,Pan-tossed paneer and capsicum with chapati,Paneer,150,true,50,150
+recipe_item,Paneer Stir Fry with Chapati,,Aashirvaad Chapati,80,false,50,200
+recipe_item,Paneer Stir Fry with Chapati,,Capsicum,80,false,50,150
+recipe_item,Paneer Stir Fry with Chapati,,Onion,60,false,40,150
+recipe_item,Paneer Stir Fry with Chapati,,Coconut Oil,8,false,30,120
+recipe_item,Paneer Stir Fry with Chapati,,Garam Masala,2,false,50,150
+recipe_item,Paneer Stir Fry with Chapati,,Salt,2,false,50,150
+recipe_item,Horse Gram Sambar,South Indian sambar with horse gram and tamarind,Horse Gram (cooked),150,true,60,160
+recipe_item,Horse Gram Sambar,,Tomato,80,false,50,150
+recipe_item,Horse Gram Sambar,,Onion,60,false,50,150
+recipe_item,Horse Gram Sambar,,Tamarind Paste,10,false,30,200
+recipe_item,Horse Gram Sambar,,Coconut Oil,8,false,30,120
+recipe_item,Horse Gram Sambar,,Mustard Seeds,2,false,50,150
+recipe_item,Horse Gram Sambar,,Curry Leaves,4,false,30,200
+recipe_item,Horse Gram Sambar,,Turmeric,1,false,50,150
+recipe_item,Horse Gram Sambar,,Coriander Powder,2,false,50,150
+recipe_item,Horse Gram Sambar,,Salt,2,false,50,150
+recipe_item,Soya Chunk Curry,High-protein soya chunks in spiced tomato gravy,Soya Chunks (dry),60,true,50,200
+recipe_item,Soya Chunk Curry,,Onion,80,false,50,150
+recipe_item,Soya Chunk Curry,,Tomato,100,false,60,150
+recipe_item,Soya Chunk Curry,,Basmati Rice (cooked),150,false,50,200
+recipe_item,Soya Chunk Curry,,Coconut Oil,8,false,30,120
+recipe_item,Soya Chunk Curry,,Garlic,6,false,50,150
+recipe_item,Soya Chunk Curry,,Garam Masala,2,false,50,150
+recipe_item,Soya Chunk Curry,,Salt,2,false,50,150
+recipe_item,Palak Paneer,Creamy spinach curry with paneer,Paneer,150,true,50,150
+recipe_item,Palak Paneer,,Spinach,200,false,70,130
+recipe_item,Palak Paneer,,Onion,80,false,50,150
+recipe_item,Palak Paneer,,Tomato,80,false,50,150
+recipe_item,Palak Paneer,,Cream,20,false,0,150
+recipe_item,Palak Paneer,,Ghee,8,false,30,120
+recipe_item,Palak Paneer,,Garlic,6,false,50,150
+recipe_item,Palak Paneer,,Ginger,4,false,50,150
+recipe_item,Palak Paneer,,Garam Masala,2,false,50,150
+recipe_item,Palak Paneer,,Salt,2,false,50,150
+recipe_item,Scrambled Eggs with Chapati,Soft scrambled eggs with whole wheat chapati,Egg (whole),150,true,50,200
+recipe_item,Scrambled Eggs with Chapati,,Aashirvaad Chapati,80,false,50,150
+recipe_item,Scrambled Eggs with Chapati,,Ghee,5,false,30,120
+recipe_item,Scrambled Eggs with Chapati,,Salt,1,false,50,150
+recipe_item,Protein Milk Bowl,Warm or cold milk with whey protein,Milk (full fat),300,true,50,150
+recipe_item,Protein Milk Bowl,,Whey Protein Powder,25,false,50,150
+recipe_item,Curd Rice,Cooling curd rice — simple and light,Basmati Rice (cooked),200,true,50,200
+recipe_item,Curd Rice,,Curd / Yogurt (plain),150,false,50,150
+recipe_item,Curd Rice,,Coconut Oil,5,false,30,120
+recipe_item,Curd Rice,,Mustard Seeds,1,false,50,150
+recipe_item,Curd Rice,,Curry Leaves,3,false,30,200
+recipe_item,Curd Rice,,Salt,2,false,50,150
+recipe_item,Tomato Rice,South-style tomato rice with tempering,Basmati Rice (cooked),200,true,50,200
+recipe_item,Tomato Rice,,Tomato,100,false,60,150
+recipe_item,Tomato Rice,,Onion,60,false,50,150
+recipe_item,Tomato Rice,,Coconut Oil,8,false,30,120
+recipe_item,Tomato Rice,,Mustard Seeds,2,false,50,150
+recipe_item,Tomato Rice,,Turmeric,1,false,50,150
+recipe_item,Tomato Rice,,Salt,2,false,50,150
+recipe_item,Paneer Bhurji with Chapati,Crumbled spiced paneer scramble with chapati,Paneer,150,true,50,150
+recipe_item,Paneer Bhurji with Chapati,,Aashirvaad Chapati,80,false,50,200
+recipe_item,Paneer Bhurji with Chapati,,Onion,60,false,50,150
+recipe_item,Paneer Bhurji with Chapati,,Tomato,60,false,50,150
+recipe_item,Paneer Bhurji with Chapati,,Capsicum,40,false,0,150
+recipe_item,Paneer Bhurji with Chapati,,Ghee,6,false,30,100
+recipe_item,Paneer Bhurji with Chapati,,Cumin Seeds,1,false,50,150
+recipe_item,Paneer Bhurji with Chapati,,Turmeric,1,false,50,150
+recipe_item,Paneer Bhurji with Chapati,,Salt,2,false,50,150
+recipe_item,Moong Dal Soup,Light thin moong dal soup — ideal filler meal,Moong Dal (cooked),150,true,60,200
+recipe_item,Moong Dal Soup,,Ghee,5,false,30,100
+recipe_item,Moong Dal Soup,,Cumin Seeds,1,false,50,150
+recipe_item,Moong Dal Soup,,Turmeric,1,false,50,150
+recipe_item,Moong Dal Soup,,Salt,2,false,50,150
+recipe_item,Egg Bhurji,Indian-style spiced scrambled eggs,Egg (whole),200,true,50,200
+recipe_item,Egg Bhurji,,Onion,60,false,50,150
+recipe_item,Egg Bhurji,,Tomato,60,false,50,150
+recipe_item,Egg Bhurji,,Capsicum,40,false,0,150
+recipe_item,Egg Bhurji,,Coconut Oil,6,false,30,100
+recipe_item,Egg Bhurji,,Cumin Seeds,1,false,50,150
+recipe_item,Egg Bhurji,,Salt,2,false,50,150
+recipe_item,Pasta Aglio Olio,Simple garlic and olive oil pasta,Penne Pasta (dry),80,true,60,200
+recipe_item,Pasta Aglio Olio,,Olive Oil,15,false,40,150
+recipe_item,Pasta Aglio Olio,,Garlic,12,false,50,200
+recipe_item,Pasta Aglio Olio,,Red Chilli Flakes,1,false,30,200
+recipe_item,Pasta Aglio Olio,,Parmesan (grated),20,false,0,200
+recipe_item,Pasta Aglio Olio,,Fresh Basil,5,false,0,300
+recipe_item,Pasta Aglio Olio,,Salt,2,false,50,150
+recipe_item,Rajma with Chapati,Kidney bean curry served with chapati instead of rice,Rajma / Kidney Beans (cooked),200,true,60,160
+recipe_item,Rajma with Chapati,,Aashirvaad Chapati,80,false,50,200
+recipe_item,Rajma with Chapati,,Onion,80,false,50,150
+recipe_item,Rajma with Chapati,,Tomato,100,false,60,150
+recipe_item,Rajma with Chapati,,Ghee,8,false,30,120
+recipe_item,Rajma with Chapati,,Garlic,8,false,50,150
+recipe_item,Rajma with Chapati,,Garam Masala,2,false,50,150
+recipe_item,Rajma with Chapati,,Salt,2,false,50,150
